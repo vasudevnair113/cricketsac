@@ -1,0 +1,28 @@
+{
+  "inputs": {
+    "deliveries": "cricket_data.csv",
+    "pitch_characteristics": "ipl_pitch_characteristics.csv"
+  },
+  "sha256": {
+    "deliveries": "49b46743fb056b57532776ec7ec95ffa18ea33ffd360d97d7fc11d624d0c2c5a",
+    "pitch_characteristics": "7b6ef3fbd4570fa17d0dedae909b34b1078812dc42563a53e5b060ae6552503b"
+  },
+  "features": [
+    "batsman",
+    "bowler",
+    "batsmanHand",
+    "bowlerHand",
+    "bowlerType",
+    "ground",
+    "format",
+    "length",
+    "line",
+    "variation",
+    "pitch_type",
+    "grass_cover",
+    "moisture",
+    "dew_prediction",
+    "bounce_and_carry"
+  ],
+  "seed": 42
+}

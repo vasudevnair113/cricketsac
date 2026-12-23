@@ -1,0 +1,5 @@
+{
+  "source": "artifacts/t20/model.pt",
+  "sha256": "78c653109061b8ddc303a8c07c29049a89b86e133dea2c492c12b541f801777e",
+  "retrained": false
+}

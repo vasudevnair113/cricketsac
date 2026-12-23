@@ -1,0 +1,199 @@
+{
+  "audit": {
+    "source_rows": 189835,
+    "usable_dated_t20_rows": 178821,
+    "excluded_undated_or_non_t20": 11014,
+    "splits": {
+      "train": {
+        "rows": 121835,
+        "matches": 581,
+        "from": "2012-12-21",
+        "to": "2021-07-10",
+        "valid_targets": {
+          "joint": 120051,
+          "shot": 121835,
+          "wicket": 121835
+        }
+      },
+      "validation": {
+        "rows": 31330,
+        "matches": 135,
+        "from": "2021-07-11",
+        "to": "2021-11-03",
+        "valid_targets": {
+          "joint": 30875,
+          "shot": 31330,
+          "wicket": 31330
+        }
+      },
+      "test": {
+        "rows": 25656,
+        "matches": 109,
+        "from": "2021-11-04",
+        "to": "2022-07-31",
+        "valid_targets": {
+          "joint": 25309,
+          "shot": 25656,
+          "wicket": 25656
+        }
+      }
+    }
+  },
+  "test_neural": {
+    "joint": {
+      "n": 25309,
+      "log_loss": 4.253697395324707,
+      "accuracy": 0.1350112608163104,
+      "spatial_accuracy": 0.1469042633055435,
+      "runs_mae": 1.1616484181609579
+    },
+    "shot": {
+      "n": 25656,
+      "log_loss": 1.8658044338226318,
+      "accuracy": 0.38762862488306826
+    },
+    "wicket": {
+      "n": 25656,
+      "log_loss": 0.19689926505088806,
+      "accuracy": 0.9493295915185531,
+      "brier": 0.047725763691995333,
+      "roc_auc": 0.6126883124676277
+    }
+  },
+  "test_training_prior": {
+    "joint": {
+      "n": 25309,
+      "log_loss": 4.503374875509178,
+      "accuracy": 0.12940060847919713,
+      "spatial_accuracy": 0.13117863210715555,
+      "runs_mae": 1.1704817754532328
+    },
+    "shot": {
+      "n": 25656,
+      "log_loss": 2.262376996661002,
+      "accuracy": 0.27194418459619585
+    },
+    "wicket": {
+      "n": 25656,
+      "log_loss": 0.20055380364395975,
+      "accuracy": 0.9493295915185531,
+      "brier": 0.04810937247864055,
+      "roc_auc": 0.5
+    }
+  },
+  "temperatures": {
+    "joint": 1.0178681062944248,
+    "shot": 1.0100183784003414,
+    "wicket": 1.0446796186862042
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 5.55453951218549,
+      "validation_loss": 5.156838849186897
+    },
+    {
+      "epoch": 2,
+      "train_loss": 5.121088953579173,
+      "validation_loss": 5.0231399714946745
+    },
+    {
+      "epoch": 3,
+      "train_loss": 5.026375466034192,
+      "validation_loss": 4.984686920046807
+    },
+    {
+      "epoch": 4,
+      "train_loss": 4.979197742558327,
+      "validation_loss": 4.94671483039856
+    },
+    {
+      "epoch": 5,
+      "train_loss": 4.943423030757103,
+      "validation_loss": 4.92851432710886
+    },
+    {
+      "epoch": 6,
+      "train_loss": 4.9140123118873404,
+      "validation_loss": 4.900784748792648
+    },
+    {
+      "epoch": 7,
+      "train_loss": 4.89072887035979,
+      "validation_loss": 4.88178368061781
+    },
+    {
+      "epoch": 8,
+      "train_loss": 4.869306123557211,
+      "validation_loss": 4.875763678550721
+    },
+    {
+      "epoch": 9,
+      "train_loss": 4.851372999303481,
+      "validation_loss": 4.855972492694855
+    },
+    {
+      "epoch": 10,
+      "train_loss": 4.8344821008313605,
+      "validation_loss": 4.853630073368549
+    },
+    {
+      "epoch": 11,
+      "train_loss": 4.819764790414762,
+      "validation_loss": 4.846284174919129
+    },
+    {
+      "epoch": 12,
+      "train_loss": 4.809308933610676,
+      "validation_loss": 4.842583480477333
+    },
+    {
+      "epoch": 13,
+      "train_loss": 4.7981365628603125,
+      "validation_loss": 4.840302221477032
+    },
+    {
+      "epoch": 14,
+      "train_loss": 4.787743360054593,
+      "validation_loss": 4.841582837700844
+    },
+    {
+      "epoch": 15,
+      "train_loss": 4.778089094562691,
+      "validation_loss": 4.840938015282154
+    },
+    {
+      "epoch": 16,
+      "train_loss": 4.7691318848553825,
+      "validation_loss": 4.832390904426575
+    },
+    {
+      "epoch": 17,
+      "train_loss": 4.761520838537136,
+      "validation_loss": 4.832531253993511
+    },
+    {
+      "epoch": 18,
+      "train_loss": 4.752260472594189,
+      "validation_loss": 4.831962311267853
+    },
+    {
+      "epoch": 19,
+      "train_loss": 4.745271538486,
+      "validation_loss": 4.8317972213029865
+    },
+    {
+      "epoch": 20,
+      "train_loss": 4.737152752756071,
+      "validation_loss": 4.8345892310142515
+    }
+  ],
+  "seed": 42,
+  "torch_version": "2.14.1",
+  "limitations": [
+    "Joint forecasts condition on recorded positive-distance shots with valid labels.",
+    "Wicket head predicts historical outcomes, not placement-induced wicket changes.",
+    "No calibrated distances, measured trajectories, pitch measurements or full fields.",
+    "Line, length and variation must be supplied as planned delivery attributes."
+  ]
+}

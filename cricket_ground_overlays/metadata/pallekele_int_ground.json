@@ -1,0 +1,112 @@
+{
+  "query": {
+    "pages": {
+      "182395686": {
+        "pageid": 182395686,
+        "ns": 6,
+        "title": "File:Pallekele Int Ground.svg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 746751,
+            "width": 1007,
+            "height": 1092,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Pallekele_Int_Ground.svg/960px-Pallekele_Int_Ground.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 960,
+            "thumbheight": 1041,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Pallekele_Int_Ground.svg/1920px-Pallekele_Int_Ground.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Pallekele_Int_Ground.svg/960px-Pallekele_Int_Ground.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 960,
+              "height": 1041,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Pallekele_Int_Ground.svg/1920px-Pallekele_Int_Ground.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Pallekele_Int_Ground.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Pallekele_Int_Ground.svg",
+            "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=182395686",
+            "sha1": "dd1bf8e0de1c8564dd23cfd6dd4f5fa1d55a590c",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2026-01-25 06:40:47",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Pallekele Int Ground",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "CC-Zero|Self-published work|Media needing categories as of 25 January 2026|All media needing categories as of 2026",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Diagram of Pallekele International Cricket Stadium showing the pitch and stands. Derived from Google Earth screen capture, created using <a href=\"//commons.wikimedia.org/wiki/Inkscape\" title=\"Inkscape\">Inkscape</a> and <a href=\"//commons.wikimedia.org/wiki/GIMP\" title=\"GIMP\">GIMP</a>",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2026-01-25",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Price_Zero\" title=\"User:Price Zero\">Price Zero</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Zero, Public Domain Dedication",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

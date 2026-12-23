@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#10251e"><title>T20 Fielding Analytics</title><link rel="stylesheet" href="/style.css"><script defer src="/assets/plotly.min.js"></script><script defer src="/app.js"></script><script defer src="/brand-ball-loader.js"></script></head>
+<body class="intro-active">
+<div class="intro-screen" id="intro-screen" aria-label="Site introduction">
+<video id="intro-video" autoplay muted playsinline preload="auto" aria-hidden="true"><source src="/intro.mp4" type="video/mp4"></video>
+</div>
+<div class="site-shell" id="site-content" inert>
+<section class="site-top" aria-label="T20 Fielding Analytics">
+<div class="brand-row"><div class="header-art"><img src="/header.png" alt="T20 Fielding Analytics"></div><div class="sac-brand"><div id="sac-ball" class="sac-ball" role="img" tabindex="0" aria-label="SAC cricket ball. Drag or use arrow keys to rotate. Automatic rotation resumes when released." aria-keyshortcuts="ArrowLeft ArrowRight ArrowUp ArrowDown"></div></div></div>
+</section>
+<div class="workspace-shell">
+<aside><form id="controls"><h2>Matchup &amp; Bowling Plan</h2><div id="matchup"></div><div id="match-context"></div><section class="field-assumptions"><h3>Field Assumptions</h3><div id="settings"></div></section></form></aside>
+<main>
+<section aria-label="Model messages"><p id="pooled" class="muted" hidden></p><div id="error" class="notice error" role="alert" hidden></div></section>
+<div id="results" aria-busy="true"><div class="analysis-grid"><section class="panel field-panel"><div class="panel-heading"><h2>Recommended Field</h2></div><div id="field" aria-label="Recommended cricket field positions"></div><div id="primary-metrics" class="metrics"></div><div class="field-spacer" aria-hidden="true"></div></section><section class="panel forecast-panel"><div class="panel-heading"><h2>Shot-Type Forecast</h2></div><div id="shots" aria-label="Shot-type probabilities"></div><div id="highlighted-metrics" class="metrics highlighted-metrics"></div><div id="proxy-metrics" class="proxy-metrics"></div></section></div>
+<section class="panel positions"><div class="panel-heading"><h2>Field Positions</h2></div><div class="table-wrap"><table><colgroup><col class="fielder-column"><col class="position-column"><col class="outside-column"></colgroup><thead><tr><th>Fielder</th><th>Part of Field</th><th>Outside Inner Circle</th></tr></thead><tbody id="positions"></tbody></table></div></section><details class="image-credits"><summary>Image Credits</summary><p id="credit" class="credit"></p></details></div>
+</main>
+</div></div>
+<script>
+(() => {
+  const screen = document.getElementById('intro-screen');
+  const video = document.getElementById('intro-video');
+  const site = document.getElementById('site-content');
+  let finishing = false;
+  let playAttempts = 0;
+
+  function finishIntro() {
+    if (finishing) return;
+    finishing = true;
+    video.pause();
+    site.inert = false;
+    document.body.classList.remove('intro-active');
+    document.body.classList.add('intro-revealed');
+    screen.classList.add('is-fading');
+    window.setTimeout(() => screen.remove(), 750);
+  }
+
+  video.addEventListener('ended', finishIntro, { once: true });
+  video.addEventListener('error', finishIntro, { once: true });
+
+  function resumeWhenVisible() {
+    if (!document.hidden) {
+      document.removeEventListener('visibilitychange', resumeWhenVisible);
+      playIntro();
+    }
+  }
+
+  function playIntro() {
+    if (finishing || !video.paused) return;
+    playAttempts += 1;
+    video.play().catch(error => {
+      if (finishing) return;
+      if (error.name === 'AbortError' && document.hidden) {
+        document.addEventListener('visibilitychange', resumeWhenVisible);
+      } else if (error.name === 'AbortError' && playAttempts < 4) {
+        window.setTimeout(playIntro, 300);
+      } else {
+        finishIntro();
+      }
+    });
+  }
+
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    finishIntro();
+  } else {
+    playIntro();
+  }
+})();
+</script>
+</body></html>

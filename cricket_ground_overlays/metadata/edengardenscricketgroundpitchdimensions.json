@@ -1,0 +1,116 @@
+{
+  "continue": {
+    "iistart": "2019-06-29T19:03:14Z",
+    "continue": "||"
+  },
+  "query": {
+    "pages": {
+      "80036490": {
+        "pageid": 80036490,
+        "ns": 6,
+        "title": "File:EdenGardensCricketGroundPitchDimensions.svg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 100358,
+            "width": 984,
+            "height": 984,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/EdenGardensCricketGroundPitchDimensions.svg/960px-EdenGardensCricketGroundPitchDimensions.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 960,
+            "thumbheight": 960,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/EdenGardensCricketGroundPitchDimensions.svg/1920px-EdenGardensCricketGroundPitchDimensions.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/EdenGardensCricketGroundPitchDimensions.svg/960px-EdenGardensCricketGroundPitchDimensions.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 960,
+              "height": 960,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/EdenGardensCricketGroundPitchDimensions.svg/1920px-EdenGardensCricketGroundPitchDimensions.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/EdenGardensCricketGroundPitchDimensions.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:EdenGardensCricketGroundPitchDimensions.svg",
+            "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=80036490",
+            "sha1": "0f3a433be7ef72b6a31d53c2706a4c05976d25cc",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2023-05-10 12:49:06",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "EdenGardensCricketGroundPitchDimensions",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Eden Gardens|Self-published work",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Diagram of Eden Gardens Cricket Ground showing the pitch and stands. Distances from the centre of the pitch to the boundary shown in metres. Derived from Google Earth screen capture.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2019-06-29",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:XrysD\" title=\"User:XrysD\">XrysD</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

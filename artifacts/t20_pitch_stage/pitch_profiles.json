@@ -1,0 +1,182 @@
+{
+  "abu dhabi": {
+    "date": "2021-10-08",
+    "stadium": "Zayed Cricket Stadium, Abu Dhabi",
+    "pitch_type": "batting-friendly",
+    "grass_cover": "medium",
+    "moisture": "medium",
+    "dew_prediction": "high",
+    "bounce_and_carry": "true bounce"
+  },
+  "sharjah": {
+    "date": "2021-10-13",
+    "stadium": "Sharjah Cricket Stadium",
+    "pitch_type": "batting-friendly",
+    "grass_cover": "low",
+    "moisture": "low",
+    "dew_prediction": "moderate",
+    "bounce_and_carry": "low"
+  },
+  "dubai": {
+    "date": "2021-10-15",
+    "stadium": "Dubai International Cricket Stadium",
+    "pitch_type": "balanced",
+    "grass_cover": "medium",
+    "moisture": "low",
+    "dew_prediction": "high",
+    "bounce_and_carry": "true bounce"
+  },
+  "maharashtra cricket association stadium pune": {
+    "date": "2022-05-14",
+    "stadium": "Maharashtra Cricket Association Stadium, Pune",
+    "pitch_type": "balanced",
+    "grass_cover": "medium",
+    "moisture": "medium",
+    "dew_prediction": "moderate",
+    "bounce_and_carry": "consistent"
+  },
+  "dr dy patil sports academy mumbai": {
+    "date": "2022-05-18",
+    "stadium": "Dr DY Patil Sports Academy, Mumbai",
+    "pitch_type": "batting-friendly",
+    "grass_cover": "medium",
+    "moisture": "medium",
+    "dew_prediction": "moderate",
+    "bounce_and_carry": "true bounce"
+  },
+  "brabourne stadium mumbai": {
+    "date": "2022-05-20",
+    "stadium": "Brabourne Stadium, Mumbai",
+    "pitch_type": "batting-friendly",
+    "grass_cover": "medium",
+    "moisture": "medium",
+    "dew_prediction": "moderate",
+    "bounce_and_carry": "true bounce"
+  },
+  "mohali": {
+    "date": "2023-05-03",
+    "stadium": "Punjab Cricket Association IS Bindra Stadium, Mohali, Chandigarh",
+    "pitch_type": "balanced",
+    "grass_cover": "medium",
+    "moisture": "medium",
+    "dew_prediction": "moderate",
+    "bounce_and_carry": "consistent"
+  },
+  "maharaja yadavindra singh international cricket stadium mullanpur": {
+    "date": "2024-04-21",
+    "stadium": "Maharaja Yadavindra Singh International Cricket Stadium, Mullanpur",
+    "pitch_type": "balanced",
+    "grass_cover": "medium",
+    "moisture": "medium",
+    "dew_prediction": "moderate",
+    "bounce_and_carry": "consistent"
+  },
+  "sawai mansingh stadium jaipur": {
+    "date": "2024-04-22",
+    "stadium": "Sawai Mansingh Stadium, Jaipur",
+    "pitch_type": "balanced",
+    "grass_cover": "medium",
+    "moisture": "medium",
+    "dew_prediction": "moderate",
+    "bounce_and_carry": "consistent"
+  },
+  "lucknow": {
+    "date": "2024-05-05",
+    "stadium": "Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",
+    "pitch_type": "balanced",
+    "grass_cover": "medium",
+    "moisture": "medium",
+    "dew_prediction": "moderate",
+    "bounce_and_carry": "consistent"
+  },
+  "himachal pradesh cricket association stadium dharamsala": {
+    "date": "2024-05-09",
+    "stadium": "Himachal Pradesh Cricket Association Stadium, Dharamsala",
+    "pitch_type": "balanced",
+    "grass_cover": "medium",
+    "moisture": "medium",
+    "dew_prediction": "moderate",
+    "bounce_and_carry": "consistent"
+  },
+  "arun jaitley stadium delhi": {
+    "date": "2024-05-14",
+    "stadium": "Arun Jaitley Stadium, Delhi",
+    "pitch_type": "balanced",
+    "grass_cover": "medium",
+    "moisture": "medium",
+    "dew_prediction": "moderate",
+    "bounce_and_carry": "consistent"
+  },
+  "barsapara cricket stadium guwahati": {
+    "date": "2024-05-15",
+    "stadium": "Barsapara Cricket Stadium, Guwahati",
+    "pitch_type": "balanced",
+    "grass_cover": "medium",
+    "moisture": "medium",
+    "dew_prediction": "moderate",
+    "bounce_and_carry": "consistent"
+  },
+  "wankhede stadium mumbai": {
+    "date": "2024-05-17",
+    "stadium": "Wankhede Stadium, Mumbai",
+    "pitch_type": "batting-friendly",
+    "grass_cover": "low",
+    "moisture": "low",
+    "dew_prediction": "high",
+    "bounce_and_carry": "true bounce"
+  },
+  "m chinnaswamy stadium bengaluru": {
+    "date": "2024-05-18",
+    "stadium": "M Chinnaswamy Stadium, Bengaluru",
+    "pitch_type": "batting-friendly",
+    "grass_cover": "low",
+    "moisture": "low",
+    "dew_prediction": "high",
+    "bounce_and_carry": "true bounce"
+  },
+  "eden gardens kolkata": {
+    "date": "2025-03-22",
+    "stadium": "Eden Gardens, Kolkata",
+    "pitch_type": "balanced",
+    "grass_cover": "medium",
+    "moisture": "medium",
+    "dew_prediction": "moderate",
+    "bounce_and_carry": "consistent"
+  },
+  "hyderabad": {
+    "date": "2025-03-23",
+    "stadium": "Rajiv Gandhi International Stadium, Uppal, Hyderabad",
+    "pitch_type": "balanced",
+    "grass_cover": "medium",
+    "moisture": "medium",
+    "dew_prediction": "moderate",
+    "bounce_and_carry": "consistent"
+  },
+  "chennai": {
+    "date": "2025-03-23",
+    "stadium": "MA Chidambaram Stadium, Chepauk, Chennai",
+    "pitch_type": "spin-friendly",
+    "grass_cover": "low",
+    "moisture": "low",
+    "dew_prediction": "low",
+    "bounce_and_carry": "low"
+  },
+  "visakhapatnam": {
+    "date": "2025-03-24",
+    "stadium": "Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium, Visakhapatnam",
+    "pitch_type": "balanced",
+    "grass_cover": "medium",
+    "moisture": "medium",
+    "dew_prediction": "moderate",
+    "bounce_and_carry": "consistent"
+  },
+  "narendra modi stadium ahmedabad": {
+    "date": "2025-03-25",
+    "stadium": "Narendra Modi Stadium, Ahmedabad",
+    "pitch_type": "batting-friendly",
+    "grass_cover": "low",
+    "moisture": "low",
+    "dew_prediction": "high",
+    "bounce_and_carry": "true bounce"
+  }
+}

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="420" viewBox="0 0 640 420">
+  <defs>
+    <linearGradient id="willow" x1="0" x2="1" y1="0" y2="1">
+      <stop stop-color="#fde3b7"/>
+      <stop offset=".48" stop-color="#f3ad5f"/>
+      <stop offset="1" stop-color="#d98440"/>
+    </linearGradient>
+    <filter id="grain" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency=".022 .004" numOctaves="3" seed="31" stitchTiles="stitch"/>
+      <feColorMatrix values=".2 0 0 0 .22  0 .16 0 0 .15  0 0 .1 0 .08  0 0 0 1 0"/>
+    </filter>
+    <radialGradient id="glow" cx=".2" cy=".08" r=".95">
+      <stop stop-color="#fff" stop-opacity=".48"/>
+      <stop offset=".52" stop-color="#fff" stop-opacity=".08"/>
+      <stop offset="1" stop-color="#704a27" stop-opacity=".16"/>
+    </radialGradient>
+  </defs>
+  <g>
+    <rect width="640" height="420" fill="url(#willow)"/>
+    <rect width="640" height="420" filter="url(#grain)" opacity=".24"/>
+    <g fill="none" stroke-linecap="round">
+    <path d="M18 0C24 96 10 236 22 420M43 0C37 138 55 274 42 420M76 0C82 120 68 302 81 420M101 0C96 133 111 282 103 420M138 0C145 156 126 308 140 420M165 0C158 117 174 288 164 420M201 0C208 134 194 299 203 420M229 0C220 136 238 277 226 420M264 0C273 118 254 310 267 420M293 0C287 149 304 280 295 420M328 0C337 126 321 298 331 420M359 0C351 142 369 302 357 420M392 0C401 135 383 276 395 420M421 0C414 121 433 314 420 420M455 0C463 151 447 288 458 420M486 0C480 138 499 292 487 420M521 0C529 119 513 304 524 420M550 0C543 154 562 282 550 420M584 0C593 129 575 310 587 420M616 0C609 148 627 280 615 420" stroke="#a77c4a" stroke-width="1.2" opacity=".22"/>
+    <path d="M6 0C12 148 3 276 13 420M60 0C54 127 69 311 58 420M119 0C126 144 112 290 122 420M184 0C177 158 194 298 183 420M247 0C255 134 239 294 250 420M314 0C307 150 324 286 312 420M380 0C387 129 372 315 383 420M446 0C439 142 455 299 445 420M511 0C520 151 502 287 514 420M578 0C570 128 589 307 577 420M638 0C630 151 646 286 636 420" stroke="#fff4dd" stroke-width="2" opacity=".3"/>
+    <path d="M0 94C104 88 182 103 292 95M327 218C425 210 532 228 640 216M40 339C176 332 242 347 373 338" stroke="#9c7040" stroke-width="1" opacity=".16"/>
+    <ellipse cx="371" cy="197" rx="8" ry="25" stroke="#996c3c" stroke-width="1.3" opacity=".14"/>
+    <ellipse cx="371" cy="197" rx="3" ry="15" stroke="#996c3c" stroke-width="1" opacity=".13"/>
+    </g>
+    <rect width="640" height="420" fill="url(#glow)"/>
+  </g>
+</svg>

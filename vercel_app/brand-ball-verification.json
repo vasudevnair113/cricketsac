@@ -1,0 +1,32 @@
+{
+  "url": "https://cricket-fielding-analytics.vercel.app",
+  "deployment": "dpl_42FfYZ4B4xPKNqLBCqVjaFdQVYfv",
+  "checks": [
+    {
+      "path": "/",
+      "matches_local": true
+    },
+    {
+      "path": "/brand-ball-loader.js",
+      "matches_local": true
+    },
+    {
+      "path": "/assets/brand/brand-ball.js",
+      "matches_local": true
+    },
+    {
+      "path": "/assets/brand/cricket-ball.glb",
+      "matches_local": true
+    },
+    {
+      "path": "/assets/brand/sac-logo.webp",
+      "matches_local": true
+    }
+  ],
+  "health": {
+    "model": "t20",
+    "runtime": "numpy",
+    "status": "ok"
+  },
+  "browser": "Local preview: 3D branding, automatic spin, drag rotation, and spin resume verified"
+}

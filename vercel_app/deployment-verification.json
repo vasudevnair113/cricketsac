@@ -1,0 +1,13 @@
+{
+  "url": "https://cricket-fielding-analytics.vercel.app",
+  "checks": {
+    "/": 200,
+    "/api/health": 200,
+    "/config.json": 200,
+    "/model/weights.npz": 404,
+    "/model/config.json": 404,
+    "circular prediction": "passed",
+    "arun jaitley stadium, delhi": "passed",
+    "invalid input": 400
+  }
+}

@@ -1,0 +1,345 @@
+match_id,date,stadium,pitch_type,grass_cover,moisture,dew_prediction,bounce_and_carry
+1216492,2020-09-19,Sheikh Zayed Stadium,Sluggish,Low,Low,High,Sluggish
+1216493,2020-09-20,Dubai International Cricket Stadium,Balanced,Medium,Low,High,True bounce
+1216534,2020-09-21,Dubai International Cricket Stadium,Balanced,Medium,Low,High,True bounce
+1216496,2020-09-22,Sharjah Cricket Stadium,Batting-friendly,Low,Low,Moderate,Low
+1216508,2020-09-23,Sheikh Zayed Stadium,Sluggish,Low,Low,High,Sluggish
+1216510,2020-09-24,Dubai International Cricket Stadium,Balanced,Medium,Low,High,True bounce
+1216539,2020-09-25,Dubai International Cricket Stadium,Balanced,Medium,Low,High,True bounce
+1216545,2020-09-26,Sheikh Zayed Stadium,Sluggish,Low,Low,High,Sluggish
+1216527,2020-09-27,Sharjah Cricket Stadium,Batting-friendly,Low,Low,Moderate,Low
+1216547,2020-09-28,Dubai International Cricket Stadium,Balanced,Medium,Low,High,True bounce
+1216532,2020-09-29,Sheikh Zayed Stadium,Sluggish,Low,Low,High,Sluggish
+1216504,2020-09-30,Dubai International Cricket Stadium,Balanced,Medium,Low,High,True bounce
+1216503,2020-10-01,Sheikh Zayed Stadium,Sluggish,Low,Low,High,Sluggish
+1216516,2020-10-02,Dubai International Cricket Stadium,Balanced,Medium,Low,High,True bounce
+1216514,2020-10-03,Sheikh Zayed Stadium,Sluggish,Low,Low,High,Sluggish
+1216515,2020-10-03,Sharjah Cricket Stadium,Batting-friendly,Low,Low,Moderate,Low
+1216513,2020-10-04,Dubai International Cricket Stadium,Balanced,Medium,Low,High,True bounce
+1216538,2020-10-04,Sharjah Cricket Stadium,Batting-friendly,Low,Low,Moderate,Low
+1216519,2020-10-05,Dubai International Cricket Stadium,Balanced,Medium,Low,High,True bounce
+1216511,2020-10-06,Sheikh Zayed Stadium,Sluggish,Low,Low,High,Sluggish
+1216501,2020-10-07,Sheikh Zayed Stadium,Sluggish,Low,Low,High,Sluggish
+1216542,2020-10-08,Dubai International Cricket Stadium,Balanced,Medium,Low,High,True bounce
+1216500,2020-10-09,Sharjah Cricket Stadium,Batting-friendly,Low,Low,Moderate,Low
+1216523,2020-10-10,Sheikh Zayed Stadium,Sluggish,Low,Low,High,Sluggish
+1216525,2020-10-10,Dubai International Cricket Stadium,Balanced,Medium,Low,High,True bounce
+1216507,2020-10-11,Dubai International Cricket Stadium,Balanced,Medium,Low,High,True bounce
+1216529,2020-10-11,Sheikh Zayed Stadium,Sluggish,Low,Low,High,Sluggish
+1216540,2020-10-12,Sharjah Cricket Stadium,Batting-friendly,Low,Low,Moderate,Low
+1216528,2020-10-13,Dubai International Cricket Stadium,Balanced,Medium,Low,High,True bounce
+1216543,2020-10-14,Dubai International Cricket Stadium,Balanced,Medium,Low,High,True bounce
+1216531,2020-10-15,Sharjah Cricket Stadium,Batting-friendly,Low,Low,Moderate,Low
+1216526,2020-10-16,Sheikh Zayed Stadium,Sluggish,Low,Low,High,Sluggish
+1216509,2020-10-17,Sharjah Cricket Stadium,Batting-friendly,Low,Low,Moderate,Low
+1216522,2020-10-17,Dubai International Cricket Stadium,Balanced,Medium,Low,High,True bounce
+1216512,2020-10-18,Sheikh Zayed Stadium,Sluggish,Low,Low,High,Sluggish
+1216517,2020-10-18,Dubai International Cricket Stadium,Balanced,Medium,Low,High,True bounce
+1216533,2020-10-19,Sheikh Zayed Stadium,Sluggish,Low,Low,High,Sluggish
+1216546,2020-10-20,Dubai International Cricket Stadium,Balanced,Medium,Low,High,True bounce
+1216494,2020-10-21,Sheikh Zayed Stadium,Sluggish,Low,Low,High,Sluggish
+1216518,2020-10-22,Dubai International Cricket Stadium,Balanced,Medium,Low,High,True bounce
+1216521,2020-10-23,Sharjah Cricket Stadium,Batting-friendly,Low,Low,Moderate,Low
+1216497,2020-10-24,Sheikh Zayed Stadium,Sluggish,Low,Low,High,Sluggish
+1216498,2020-10-24,Dubai International Cricket Stadium,Balanced,Medium,Low,High,True bounce
+1216541,2020-10-25,Sheikh Zayed Stadium,Sluggish,Low,Low,High,Sluggish
+1216544,2020-10-25,Dubai International Cricket Stadium,Balanced,Medium,Low,High,True bounce
+1216520,2020-10-26,Sharjah Cricket Stadium,Batting-friendly,Low,Low,Moderate,Low
+1216524,2020-10-27,Dubai International Cricket Stadium,Balanced,Medium,Low,High,True bounce
+1216499,2020-10-28,Sheikh Zayed Stadium,Sluggish,Low,Low,High,Sluggish
+1216536,2020-10-29,Dubai International Cricket Stadium,Balanced,Medium,Low,High,True bounce
+1216537,2020-10-30,Sheikh Zayed Stadium,Sluggish,Low,Low,High,Sluggish
+1216502,2020-10-31,Sharjah Cricket Stadium,Batting-friendly,Low,Low,Moderate,Low
+1216535,2020-10-31,Dubai International Cricket Stadium,Balanced,Medium,Low,High,True bounce
+1216506,2020-11-01,Sheikh Zayed Stadium,Sluggish,Low,Low,High,Sluggish
+1216530,2020-11-01,Dubai International Cricket Stadium,Balanced,Medium,Low,High,True bounce
+1216505,2020-11-02,Sheikh Zayed Stadium,Sluggish,Low,Low,High,Sluggish
+1216495,2020-11-03,Sharjah Cricket Stadium,Batting-friendly,Low,Low,Moderate,Low
+1237177,2020-11-05,Dubai International Cricket Stadium,Balanced,Medium,Low,High,True bounce
+1237178,2020-11-06,Sheikh Zayed Stadium,Sluggish,Low,Low,High,Sluggish
+1237180,2020-11-08,Sheikh Zayed Stadium,Sluggish,Low,Low,High,Sluggish
+1237181,2020-11-10,Dubai International Cricket Stadium,Balanced,Medium,Low,High,True bounce
+1254058,2021-04-09,"MA Chidambaram Stadium, Chepauk, Chennai",Spin-friendly,Low,Low,Low,Low
+1254059,2021-04-10,"Wankhede Stadium, Mumbai",Batting-friendly,Low,Low,High,True bounce
+1254060,2021-04-11,"MA Chidambaram Stadium, Chepauk, Chennai",Spin-friendly,Low,Low,Low,Low
+1254061,2021-04-12,"Wankhede Stadium, Mumbai",Batting-friendly,Low,Low,High,True bounce
+1254062,2021-04-13,"MA Chidambaram Stadium, Chepauk, Chennai",Spin-friendly,Low,Low,Low,Low
+1254063,2021-04-14,"MA Chidambaram Stadium, Chepauk, Chennai",Spin-friendly,Low,Low,Low,Low
+1254064,2021-04-15,"Wankhede Stadium, Mumbai",Batting-friendly,Low,Low,High,True bounce
+1254065,2021-04-16,"Wankhede Stadium, Mumbai",Batting-friendly,Low,Low,High,True bounce
+1254066,2021-04-17,"MA Chidambaram Stadium, Chepauk, Chennai",Spin-friendly,Low,Low,Low,Low
+1254067,2021-04-18,"MA Chidambaram Stadium, Chepauk, Chennai",Spin-friendly,Low,Low,Low,Low
+1254068,2021-04-18,"Wankhede Stadium, Mumbai",Batting-friendly,Low,Low,High,True bounce
+1254069,2021-04-19,"Wankhede Stadium, Mumbai",Batting-friendly,Low,Low,High,True bounce
+1254070,2021-04-20,"MA Chidambaram Stadium, Chepauk, Chennai",Spin-friendly,Low,Low,Low,Low
+1254071,2021-04-21,"MA Chidambaram Stadium, Chepauk, Chennai",Spin-friendly,Low,Low,Low,Low
+1254072,2021-04-21,"Wankhede Stadium, Mumbai",Batting-friendly,Low,Low,High,True bounce
+1254073,2021-04-22,"Wankhede Stadium, Mumbai",Batting-friendly,Low,Low,High,True bounce
+1254074,2021-04-23,"MA Chidambaram Stadium, Chepauk, Chennai",Spin-friendly,Low,Low,Low,Low
+1254075,2021-04-24,"Wankhede Stadium, Mumbai",Batting-friendly,Low,Low,High,True bounce
+1254076,2021-04-25,"Wankhede Stadium, Mumbai",Batting-friendly,Low,Low,High,True bounce
+1254077,2021-04-25,"MA Chidambaram Stadium, Chepauk, Chennai",Spin-friendly,Low,Low,Low,Low
+1254078,2021-04-26,"Narendra Modi Stadium, Ahmedabad",Batting-friendly,Low,Low,High,True bounce
+1254079,2021-04-27,"Narendra Modi Stadium, Ahmedabad",Batting-friendly,Low,Low,High,True bounce
+1254080,2021-04-28,"Arun Jaitley Stadium, Delhi",Balanced,Medium,Medium,Moderate,Consistent
+1254081,2021-04-29,"Arun Jaitley Stadium, Delhi",Balanced,Medium,Medium,Moderate,Consistent
+1254082,2021-04-29,"Narendra Modi Stadium, Ahmedabad",Batting-friendly,Low,Low,High,True bounce
+1254083,2021-04-30,"Narendra Modi Stadium, Ahmedabad",Batting-friendly,Low,Low,High,True bounce
+1254084,2021-05-01,"Arun Jaitley Stadium, Delhi",Balanced,Medium,Medium,Moderate,Consistent
+1254085,2021-05-02,"Arun Jaitley Stadium, Delhi",Balanced,Medium,Medium,Moderate,Consistent
+1254086,2021-05-02,"Narendra Modi Stadium, Ahmedabad",Batting-friendly,Low,Low,High,True bounce
+1254104,2021-09-19,Dubai International Cricket Stadium,Balanced,Medium,Low,High,True bounce
+1254087,2021-09-20,"Zayed Cricket Stadium, Abu Dhabi",Batting-friendly,Medium,Medium,High,True bounce
+1254111,2021-09-21,Dubai International Cricket Stadium,Balanced,Medium,Low,High,True bounce
+1254105,2021-09-22,Dubai International Cricket Stadium,Balanced,Medium,Low,High,True bounce
+1254096,2021-09-23,"Zayed Cricket Stadium, Abu Dhabi",Batting-friendly,Medium,Medium,High,True bounce
+1254113,2021-09-24,Sharjah Cricket Stadium,Batting-friendly,Low,Low,Moderate,Low
+1254097,2021-09-25,"Zayed Cricket Stadium, Abu Dhabi",Batting-friendly,Medium,Medium,High,True bounce
+1254107,2021-09-25,Sharjah Cricket Stadium,Batting-friendly,Low,Low,Moderate,Low
+1254098,2021-09-26,"Zayed Cricket Stadium, Abu Dhabi",Batting-friendly,Medium,Medium,High,True bounce
+1254108,2021-09-26,Dubai International Cricket Stadium,Balanced,Medium,Low,High,True bounce
+1254100,2021-09-27,Dubai International Cricket Stadium,Balanced,Medium,Low,High,True bounce
+1254092,2021-09-28,Sharjah Cricket Stadium,Batting-friendly,Low,Low,Moderate,Low
+1254099,2021-09-28,"Zayed Cricket Stadium, Abu Dhabi",Batting-friendly,Medium,Medium,High,True bounce
+1254103,2021-09-29,Dubai International Cricket Stadium,Balanced,Medium,Low,High,True bounce
+1254091,2021-09-30,Sharjah Cricket Stadium,Batting-friendly,Low,Low,Moderate,Low
+1254102,2021-10-01,Dubai International Cricket Stadium,Balanced,Medium,Low,High,True bounce
+1254089,2021-10-02,"Zayed Cricket Stadium, Abu Dhabi",Batting-friendly,Medium,Medium,High,True bounce
+1254112,2021-10-02,Sharjah Cricket Stadium,Batting-friendly,Low,Low,Moderate,Low
+1254090,2021-10-03,Sharjah Cricket Stadium,Batting-friendly,Low,Low,Moderate,Low
+1254109,2021-10-03,Dubai International Cricket Stadium,Balanced,Medium,Low,High,True bounce
+1254110,2021-10-04,Dubai International Cricket Stadium,Balanced,Medium,Low,High,True bounce
+1254093,2021-10-05,Sharjah Cricket Stadium,Batting-friendly,Low,Low,Moderate,Low
+1254095,2021-10-06,"Zayed Cricket Stadium, Abu Dhabi",Batting-friendly,Medium,Medium,High,True bounce
+1254094,2021-10-07,Dubai International Cricket Stadium,Balanced,Medium,Low,High,True bounce
+1254106,2021-10-07,Sharjah Cricket Stadium,Batting-friendly,Low,Low,Moderate,Low
+1254088,2021-10-08,"Zayed Cricket Stadium, Abu Dhabi",Batting-friendly,Medium,Medium,High,True bounce
+1254101,2021-10-08,Dubai International Cricket Stadium,Balanced,Medium,Low,High,True bounce
+1254114,2021-10-10,Dubai International Cricket Stadium,Balanced,Medium,Low,High,True bounce
+1254115,2021-10-11,Sharjah Cricket Stadium,Batting-friendly,Low,Low,Moderate,Low
+1254116,2021-10-13,Sharjah Cricket Stadium,Batting-friendly,Low,Low,Moderate,Low
+1254117,2021-10-15,Dubai International Cricket Stadium,Balanced,Medium,Low,High,True bounce
+1304047,2022-03-26,"Wankhede Stadium, Mumbai",Batting-friendly,Low,Low,High,True bounce
+1304048,2022-03-27,"Brabourne Stadium, Mumbai",Batting-friendly,Medium,Medium,Moderate,True bounce
+1304049,2022-03-27,"Dr DY Patil Sports Academy, Mumbai",Batting-friendly,Medium,Medium,Moderate,True bounce
+1304050,2022-03-28,"Wankhede Stadium, Mumbai",Batting-friendly,Low,Low,High,True bounce
+1304051,2022-03-29,"Maharashtra Cricket Association Stadium, Pune",Balanced,Medium,Medium,Moderate,Consistent
+1304052,2022-03-30,"Dr DY Patil Sports Academy, Mumbai",Batting-friendly,Medium,Medium,Moderate,True bounce
+1304053,2022-03-31,"Brabourne Stadium, Mumbai",Batting-friendly,Medium,Medium,Moderate,True bounce
+1304054,2022-04-01,"Wankhede Stadium, Mumbai",Batting-friendly,Low,Low,High,True bounce
+1304055,2022-04-02,"Dr DY Patil Sports Academy, Mumbai",Batting-friendly,Medium,Medium,Moderate,True bounce
+1304056,2022-04-02,"Maharashtra Cricket Association Stadium, Pune",Balanced,Medium,Medium,Moderate,Consistent
+1304057,2022-04-03,"Brabourne Stadium, Mumbai",Batting-friendly,Medium,Medium,Moderate,True bounce
+1304058,2022-04-04,"Dr DY Patil Sports Academy, Mumbai",Batting-friendly,Medium,Medium,Moderate,True bounce
+1304059,2022-04-05,"Wankhede Stadium, Mumbai",Batting-friendly,Low,Low,High,True bounce
+1304060,2022-04-06,"Maharashtra Cricket Association Stadium, Pune",Balanced,Medium,Medium,Moderate,Consistent
+1304061,2022-04-07,"Dr DY Patil Sports Academy, Mumbai",Batting-friendly,Medium,Medium,Moderate,True bounce
+1304062,2022-04-08,"Brabourne Stadium, Mumbai",Batting-friendly,Medium,Medium,Moderate,True bounce
+1304063,2022-04-09,"Dr DY Patil Sports Academy, Mumbai",Batting-friendly,Medium,Medium,Moderate,True bounce
+1304064,2022-04-09,"Maharashtra Cricket Association Stadium, Pune",Balanced,Medium,Medium,Moderate,Consistent
+1304065,2022-04-10,"Brabourne Stadium, Mumbai",Batting-friendly,Medium,Medium,Moderate,True bounce
+1304066,2022-04-10,"Wankhede Stadium, Mumbai",Batting-friendly,Low,Low,High,True bounce
+1304067,2022-04-11,"Dr DY Patil Sports Academy, Mumbai",Batting-friendly,Medium,Medium,Moderate,True bounce
+1304068,2022-04-12,"Dr DY Patil Sports Academy, Mumbai",Batting-friendly,Medium,Medium,Moderate,True bounce
+1304069,2022-04-13,"Maharashtra Cricket Association Stadium, Pune",Balanced,Medium,Medium,Moderate,Consistent
+1304070,2022-04-14,"Dr DY Patil Sports Academy, Mumbai",Batting-friendly,Medium,Medium,Moderate,True bounce
+1304071,2022-04-15,"Brabourne Stadium, Mumbai",Batting-friendly,Medium,Medium,Moderate,True bounce
+1304072,2022-04-16,"Brabourne Stadium, Mumbai",Batting-friendly,Medium,Medium,Moderate,True bounce
+1304073,2022-04-16,"Wankhede Stadium, Mumbai",Batting-friendly,Low,Low,High,True bounce
+1304074,2022-04-17,"Dr DY Patil Sports Academy, Mumbai",Batting-friendly,Medium,Medium,Moderate,True bounce
+1304075,2022-04-17,"Maharashtra Cricket Association Stadium, Pune",Balanced,Medium,Medium,Moderate,Consistent
+1304076,2022-04-18,"Brabourne Stadium, Mumbai",Batting-friendly,Medium,Medium,Moderate,True bounce
+1304077,2022-04-19,"Dr DY Patil Sports Academy, Mumbai",Batting-friendly,Medium,Medium,Moderate,True bounce
+1304078,2022-04-20,"Brabourne Stadium, Mumbai",Batting-friendly,Medium,Medium,Moderate,True bounce
+1304079,2022-04-21,"Dr DY Patil Sports Academy, Mumbai",Batting-friendly,Medium,Medium,Moderate,True bounce
+1304080,2022-04-22,"Wankhede Stadium, Mumbai",Batting-friendly,Low,Low,High,True bounce
+1304081,2022-04-23,"Dr DY Patil Sports Academy, Mumbai",Batting-friendly,Medium,Medium,Moderate,True bounce
+1304082,2022-04-23,"Brabourne Stadium, Mumbai",Batting-friendly,Medium,Medium,Moderate,True bounce
+1304083,2022-04-24,"Wankhede Stadium, Mumbai",Batting-friendly,Low,Low,High,True bounce
+1304084,2022-04-25,"Wankhede Stadium, Mumbai",Batting-friendly,Low,Low,High,True bounce
+1304085,2022-04-26,"Maharashtra Cricket Association Stadium, Pune",Balanced,Medium,Medium,Moderate,Consistent
+1304086,2022-04-27,"Wankhede Stadium, Mumbai",Batting-friendly,Low,Low,High,True bounce
+1304087,2022-04-28,"Wankhede Stadium, Mumbai",Batting-friendly,Low,Low,High,True bounce
+1304088,2022-04-29,"Maharashtra Cricket Association Stadium, Pune",Balanced,Medium,Medium,Moderate,Consistent
+1304089,2022-04-30,"Brabourne Stadium, Mumbai",Batting-friendly,Medium,Medium,Moderate,True bounce
+1304090,2022-04-30,"Dr DY Patil Sports Academy, Mumbai",Batting-friendly,Medium,Medium,Moderate,True bounce
+1304091,2022-05-01,"Wankhede Stadium, Mumbai",Batting-friendly,Low,Low,High,True bounce
+1304092,2022-05-01,"Maharashtra Cricket Association Stadium, Pune",Balanced,Medium,Medium,Moderate,Consistent
+1304093,2022-05-02,"Wankhede Stadium, Mumbai",Batting-friendly,Low,Low,High,True bounce
+1304094,2022-05-03,"Dr DY Patil Sports Academy, Mumbai",Batting-friendly,Medium,Medium,Moderate,True bounce
+1304095,2022-05-04,"Maharashtra Cricket Association Stadium, Pune",Balanced,Medium,Medium,Moderate,Consistent
+1304096,2022-05-05,"Brabourne Stadium, Mumbai",Batting-friendly,Medium,Medium,Moderate,True bounce
+1304097,2022-05-06,"Brabourne Stadium, Mumbai",Batting-friendly,Medium,Medium,Moderate,True bounce
+1304098,2022-05-07,"Wankhede Stadium, Mumbai",Batting-friendly,Low,Low,High,True bounce
+1304099,2022-05-07,"Maharashtra Cricket Association Stadium, Pune",Balanced,Medium,Medium,Moderate,Consistent
+1304100,2022-05-08,"Wankhede Stadium, Mumbai",Batting-friendly,Low,Low,High,True bounce
+1304101,2022-05-08,"Dr DY Patil Sports Academy, Mumbai",Batting-friendly,Medium,Medium,Moderate,True bounce
+1304102,2022-05-09,"Dr DY Patil Sports Academy, Mumbai",Batting-friendly,Medium,Medium,Moderate,True bounce
+1304103,2022-05-10,"Maharashtra Cricket Association Stadium, Pune",Balanced,Medium,Medium,Moderate,Consistent
+1304104,2022-05-11,"Dr DY Patil Sports Academy, Mumbai",Batting-friendly,Medium,Medium,Moderate,True bounce
+1304105,2022-05-12,"Wankhede Stadium, Mumbai",Batting-friendly,Low,Low,High,True bounce
+1304106,2022-05-13,"Brabourne Stadium, Mumbai",Batting-friendly,Medium,Medium,Moderate,True bounce
+1304107,2022-05-14,"Maharashtra Cricket Association Stadium, Pune",Balanced,Medium,Medium,Moderate,Consistent
+1304108,2022-05-15,"Wankhede Stadium, Mumbai",Batting-friendly,Low,Low,High,True bounce
+1304109,2022-05-15,"Brabourne Stadium, Mumbai",Batting-friendly,Medium,Medium,Moderate,True bounce
+1304110,2022-05-16,"Dr DY Patil Sports Academy, Mumbai",Batting-friendly,Medium,Medium,Moderate,True bounce
+1304111,2022-05-17,"Wankhede Stadium, Mumbai",Batting-friendly,Low,Low,High,True bounce
+1304112,2022-05-18,"Dr DY Patil Sports Academy, Mumbai",Batting-friendly,Medium,Medium,Moderate,True bounce
+1304113,2022-05-19,"Wankhede Stadium, Mumbai",Batting-friendly,Low,Low,High,True bounce
+1304114,2022-05-20,"Brabourne Stadium, Mumbai",Batting-friendly,Medium,Medium,Moderate,True bounce
+1304115,2022-05-21,"Wankhede Stadium, Mumbai",Batting-friendly,Low,Low,High,True bounce
+1304116,2022-05-22,"Wankhede Stadium, Mumbai",Batting-friendly,Low,Low,High,True bounce
+1312197,2022-05-24,"Eden Gardens, Kolkata",Balanced,Medium,Medium,Moderate,Consistent
+1312198,2022-05-25,"Eden Gardens, Kolkata",Balanced,Medium,Medium,Moderate,Consistent
+1312199,2022-05-27,"Narendra Modi Stadium, Ahmedabad",Batting-friendly,Low,Low,High,True bounce
+1312200,2022-05-29,"Narendra Modi Stadium, Ahmedabad",Batting-friendly,Low,Low,High,True bounce
+1359475,2023-03-31,"Narendra Modi Stadium, Ahmedabad",Batting-friendly,Low,Low,High,True bounce
+1359476,2023-04-01,"Punjab Cricket Association IS Bindra Stadium, Mohali, Chandigarh",Balanced,Medium,Medium,Moderate,Consistent
+1359477,2023-04-01,"Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",Balanced,Medium,Medium,Moderate,Consistent
+1359478,2023-04-02,"Rajiv Gandhi International Stadium, Uppal, Hyderabad",Balanced,Medium,Medium,Moderate,Consistent
+1359479,2023-04-02,"M Chinnaswamy Stadium, Bengaluru",Batting-friendly,Low,Low,High,True bounce
+1359480,2023-04-03,"MA Chidambaram Stadium, Chepauk, Chennai",Spin-friendly,Low,Low,Low,Low
+1359481,2023-04-04,"Arun Jaitley Stadium, Delhi",Balanced,Medium,Medium,Moderate,Consistent
+1359482,2023-04-05,"Barsapara Cricket Stadium, Guwahati",Balanced,Medium,Medium,Moderate,Consistent
+1359483,2023-04-06,"Eden Gardens, Kolkata",Balanced,Medium,Medium,Moderate,Consistent
+1359484,2023-04-07,"Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",Balanced,Medium,Medium,Moderate,Consistent
+1359485,2023-04-08,"Barsapara Cricket Stadium, Guwahati",Balanced,Medium,Medium,Moderate,Consistent
+1359486,2023-04-08,"Wankhede Stadium, Mumbai",Batting-friendly,Low,Low,High,True bounce
+1359487,2023-04-09,"Narendra Modi Stadium, Ahmedabad",Batting-friendly,Low,Low,High,True bounce
+1359488,2023-04-09,"Rajiv Gandhi International Stadium, Uppal, Hyderabad",Balanced,Medium,Medium,Moderate,Consistent
+1359489,2023-04-10,"M Chinnaswamy Stadium, Bengaluru",Batting-friendly,Low,Low,High,True bounce
+1359490,2023-04-11,"Arun Jaitley Stadium, Delhi",Balanced,Medium,Medium,Moderate,Consistent
+1359491,2023-04-12,"MA Chidambaram Stadium, Chepauk, Chennai",Spin-friendly,Low,Low,Low,Low
+1359492,2023-04-13,"Punjab Cricket Association IS Bindra Stadium, Mohali, Chandigarh",Balanced,Medium,Medium,Moderate,Consistent
+1359493,2023-04-14,"Eden Gardens, Kolkata",Balanced,Medium,Medium,Moderate,Consistent
+1359494,2023-04-15,"M Chinnaswamy Stadium, Bengaluru",Batting-friendly,Low,Low,High,True bounce
+1359495,2023-04-15,"Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",Balanced,Medium,Medium,Moderate,Consistent
+1359496,2023-04-16,"Wankhede Stadium, Mumbai",Batting-friendly,Low,Low,High,True bounce
+1359497,2023-04-16,"Narendra Modi Stadium, Ahmedabad",Batting-friendly,Low,Low,High,True bounce
+1359498,2023-04-17,"M Chinnaswamy Stadium, Bengaluru",Batting-friendly,Low,Low,High,True bounce
+1359499,2023-04-18,"Rajiv Gandhi International Stadium, Uppal, Hyderabad",Balanced,Medium,Medium,Moderate,Consistent
+1359500,2023-04-19,"Sawai Mansingh Stadium, Jaipur",Balanced,Medium,Medium,Moderate,Consistent
+1359501,2023-04-20,"Punjab Cricket Association IS Bindra Stadium, Mohali, Chandigarh",Balanced,Medium,Medium,Moderate,Consistent
+1359502,2023-04-20,"Arun Jaitley Stadium, Delhi",Balanced,Medium,Medium,Moderate,Consistent
+1359503,2023-04-21,"MA Chidambaram Stadium, Chepauk, Chennai",Spin-friendly,Low,Low,Low,Low
+1359504,2023-04-22,"Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",Balanced,Medium,Medium,Moderate,Consistent
+1359505,2023-04-22,"Wankhede Stadium, Mumbai",Batting-friendly,Low,Low,High,True bounce
+1359506,2023-04-23,"M Chinnaswamy Stadium, Bengaluru",Batting-friendly,Low,Low,High,True bounce
+1359507,2023-04-23,"Eden Gardens, Kolkata",Balanced,Medium,Medium,Moderate,Consistent
+1359508,2023-04-24,"Rajiv Gandhi International Stadium, Uppal, Hyderabad",Balanced,Medium,Medium,Moderate,Consistent
+1359509,2023-04-25,"Narendra Modi Stadium, Ahmedabad",Batting-friendly,Low,Low,High,True bounce
+1359510,2023-04-26,"M Chinnaswamy Stadium, Bengaluru",Batting-friendly,Low,Low,High,True bounce
+1359511,2023-04-27,"Sawai Mansingh Stadium, Jaipur",Balanced,Medium,Medium,Moderate,Consistent
+1359512,2023-04-28,"Punjab Cricket Association IS Bindra Stadium, Mohali, Chandigarh",Balanced,Medium,Medium,Moderate,Consistent
+1359513,2023-04-29,"Eden Gardens, Kolkata",Balanced,Medium,Medium,Moderate,Consistent
+1359514,2023-04-29,"Arun Jaitley Stadium, Delhi",Balanced,Medium,Medium,Moderate,Consistent
+1359515,2023-04-30,"MA Chidambaram Stadium, Chepauk, Chennai",Spin-friendly,Low,Low,Low,Low
+1359516,2023-04-30,"Wankhede Stadium, Mumbai",Batting-friendly,Low,Low,High,True bounce
+1359517,2023-05-01,"Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",Balanced,Medium,Medium,Moderate,Consistent
+1359518,2023-05-02,"Narendra Modi Stadium, Ahmedabad",Batting-friendly,Low,Low,High,True bounce
+1359519,2023-05-03,"Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",Balanced,Medium,Medium,Moderate,Consistent
+1359520,2023-05-03,"Punjab Cricket Association IS Bindra Stadium, Mohali, Chandigarh",Balanced,Medium,Medium,Moderate,Consistent
+1359521,2023-05-04,"Rajiv Gandhi International Stadium, Uppal, Hyderabad",Balanced,Medium,Medium,Moderate,Consistent
+1359522,2023-05-05,"Sawai Mansingh Stadium, Jaipur",Balanced,Medium,Medium,Moderate,Consistent
+1359523,2023-05-06,"MA Chidambaram Stadium, Chepauk, Chennai",Spin-friendly,Low,Low,Low,Low
+1359524,2023-05-06,"Arun Jaitley Stadium, Delhi",Balanced,Medium,Medium,Moderate,Consistent
+1359525,2023-05-07,"Narendra Modi Stadium, Ahmedabad",Batting-friendly,Low,Low,High,True bounce
+1359526,2023-05-07,"Sawai Mansingh Stadium, Jaipur",Balanced,Medium,Medium,Moderate,Consistent
+1359527,2023-05-08,"Eden Gardens, Kolkata",Balanced,Medium,Medium,Moderate,Consistent
+1359528,2023-05-09,"Wankhede Stadium, Mumbai",Batting-friendly,Low,Low,High,True bounce
+1359529,2023-05-10,"MA Chidambaram Stadium, Chepauk, Chennai",Spin-friendly,Low,Low,Low,Low
+1359530,2023-05-11,"Eden Gardens, Kolkata",Balanced,Medium,Medium,Moderate,Consistent
+1359531,2023-05-12,"Wankhede Stadium, Mumbai",Batting-friendly,Low,Low,High,True bounce
+1359532,2023-05-13,"Rajiv Gandhi International Stadium, Uppal, Hyderabad",Balanced,Medium,Medium,Moderate,Consistent
+1359533,2023-05-13,"Arun Jaitley Stadium, Delhi",Balanced,Medium,Medium,Moderate,Consistent
+1359534,2023-05-14,"Sawai Mansingh Stadium, Jaipur",Balanced,Medium,Medium,Moderate,Consistent
+1359535,2023-05-14,"MA Chidambaram Stadium, Chepauk, Chennai",Spin-friendly,Low,Low,Low,Low
+1359536,2023-05-15,"Narendra Modi Stadium, Ahmedabad",Batting-friendly,Low,Low,High,True bounce
+1359537,2023-05-16,"Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",Balanced,Medium,Medium,Moderate,Consistent
+1359538,2023-05-17,"Himachal Pradesh Cricket Association Stadium, Dharamsala",Balanced,Medium,Medium,Moderate,Consistent
+1359539,2023-05-18,"Rajiv Gandhi International Stadium, Uppal, Hyderabad",Balanced,Medium,Medium,Moderate,Consistent
+1359540,2023-05-19,"Himachal Pradesh Cricket Association Stadium, Dharamsala",Balanced,Medium,Medium,Moderate,Consistent
+1359541,2023-05-20,"Arun Jaitley Stadium, Delhi",Balanced,Medium,Medium,Moderate,Consistent
+1359542,2023-05-20,"Eden Gardens, Kolkata",Balanced,Medium,Medium,Moderate,Consistent
+1359543,2023-05-21,"Wankhede Stadium, Mumbai",Batting-friendly,Low,Low,High,True bounce
+1359544,2023-05-21,"M Chinnaswamy Stadium, Bengaluru",Batting-friendly,Low,Low,High,True bounce
+1370350,2023-05-23,"MA Chidambaram Stadium, Chepauk, Chennai",Spin-friendly,Low,Low,Low,Low
+1370351,2023-05-24,"MA Chidambaram Stadium, Chepauk, Chennai",Spin-friendly,Low,Low,Low,Low
+1370352,2023-05-26,"Narendra Modi Stadium, Ahmedabad",Batting-friendly,Low,Low,High,True bounce
+1370353,2023-05-29,"Narendra Modi Stadium, Ahmedabad",Batting-friendly,Low,Low,High,True bounce
+1422119,2024-03-22,"MA Chidambaram Stadium, Chepauk, Chennai",Spin-friendly,Low,Low,Low,Low
+1422120,2024-03-23,"Maharaja Yadavindra Singh International Cricket Stadium, Mullanpur",Balanced,Medium,Medium,Moderate,Consistent
+1422121,2024-03-23,"Eden Gardens, Kolkata",Balanced,Medium,Medium,Moderate,Consistent
+1422122,2024-03-24,"Sawai Mansingh Stadium, Jaipur",Balanced,Medium,Medium,Moderate,Consistent
+1422123,2024-03-24,"Narendra Modi Stadium, Ahmedabad",Batting-friendly,Low,Low,High,True bounce
+1422124,2024-03-25,"M Chinnaswamy Stadium, Bengaluru",Batting-friendly,Low,Low,High,True bounce
+1422125,2024-03-26,"MA Chidambaram Stadium, Chepauk, Chennai",Spin-friendly,Low,Low,Low,Low
+1422126,2024-03-27,"Rajiv Gandhi International Stadium, Uppal, Hyderabad",Balanced,Medium,Medium,Moderate,Consistent
+1422127,2024-03-28,"Sawai Mansingh Stadium, Jaipur",Balanced,Medium,Medium,Moderate,Consistent
+1422128,2024-03-29,"M Chinnaswamy Stadium, Bengaluru",Batting-friendly,Low,Low,High,True bounce
+1422129,2024-03-30,"Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",Balanced,Medium,Medium,Moderate,Consistent
+1422130,2024-03-31,"Narendra Modi Stadium, Ahmedabad",Batting-friendly,Low,Low,High,True bounce
+1422131,2024-03-31,"Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium, Visakhapatnam",Balanced,Medium,Medium,Moderate,Consistent
+1422132,2024-04-01,"Wankhede Stadium, Mumbai",Batting-friendly,Low,Low,High,True bounce
+1422133,2024-04-02,"M Chinnaswamy Stadium, Bengaluru",Batting-friendly,Low,Low,High,True bounce
+1422134,2024-04-03,"Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium, Visakhapatnam",Balanced,Medium,Medium,Moderate,Consistent
+1422135,2024-04-04,"Narendra Modi Stadium, Ahmedabad",Batting-friendly,Low,Low,High,True bounce
+1422136,2024-04-05,"Rajiv Gandhi International Stadium, Uppal, Hyderabad",Balanced,Medium,Medium,Moderate,Consistent
+1422137,2024-04-06,"Sawai Mansingh Stadium, Jaipur",Balanced,Medium,Medium,Moderate,Consistent
+1422138,2024-04-07,"Wankhede Stadium, Mumbai",Batting-friendly,Low,Low,High,True bounce
+1422139,2024-04-07,"Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",Balanced,Medium,Medium,Moderate,Consistent
+1426260,2024-04-08,"MA Chidambaram Stadium, Chepauk, Chennai",Spin-friendly,Low,Low,Low,Low
+1426261,2024-04-09,"Maharaja Yadavindra Singh International Cricket Stadium, Mullanpur",Balanced,Medium,Medium,Moderate,Consistent
+1426262,2024-04-10,"Sawai Mansingh Stadium, Jaipur",Balanced,Medium,Medium,Moderate,Consistent
+1426263,2024-04-11,"Wankhede Stadium, Mumbai",Batting-friendly,Low,Low,High,True bounce
+1426264,2024-04-12,"Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",Balanced,Medium,Medium,Moderate,Consistent
+1426265,2024-04-13,"Maharaja Yadavindra Singh International Cricket Stadium, Mullanpur",Balanced,Medium,Medium,Moderate,Consistent
+1426266,2024-04-14,"Eden Gardens, Kolkata",Balanced,Medium,Medium,Moderate,Consistent
+1426267,2024-04-14,"Wankhede Stadium, Mumbai",Batting-friendly,Low,Low,High,True bounce
+1426268,2024-04-15,"M Chinnaswamy Stadium, Bengaluru",Batting-friendly,Low,Low,High,True bounce
+1426269,2024-04-16,"Eden Gardens, Kolkata",Balanced,Medium,Medium,Moderate,Consistent
+1426270,2024-04-17,"Narendra Modi Stadium, Ahmedabad",Batting-friendly,Low,Low,High,True bounce
+1426271,2024-04-18,"Maharaja Yadavindra Singh International Cricket Stadium, Mullanpur",Balanced,Medium,Medium,Moderate,Consistent
+1426272,2024-04-19,"Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",Balanced,Medium,Medium,Moderate,Consistent
+1426273,2024-04-20,"Arun Jaitley Stadium, Delhi",Balanced,Medium,Medium,Moderate,Consistent
+1426274,2024-04-21,"Eden Gardens, Kolkata",Balanced,Medium,Medium,Moderate,Consistent
+1426275,2024-04-21,"Maharaja Yadavindra Singh International Cricket Stadium, Mullanpur",Balanced,Medium,Medium,Moderate,Consistent
+1426276,2024-04-22,"Sawai Mansingh Stadium, Jaipur",Balanced,Medium,Medium,Moderate,Consistent
+1426277,2024-04-23,"MA Chidambaram Stadium, Chepauk, Chennai",Spin-friendly,Low,Low,Low,Low
+1426278,2024-04-24,"Arun Jaitley Stadium, Delhi",Balanced,Medium,Medium,Moderate,Consistent
+1426279,2024-04-25,"Rajiv Gandhi International Stadium, Uppal, Hyderabad",Balanced,Medium,Medium,Moderate,Consistent
+1426280,2024-04-26,"Eden Gardens, Kolkata",Balanced,Medium,Medium,Moderate,Consistent
+1426281,2024-04-27,"Arun Jaitley Stadium, Delhi",Balanced,Medium,Medium,Moderate,Consistent
+1426282,2024-04-27,"Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",Balanced,Medium,Medium,Moderate,Consistent
+1426283,2024-04-28,"Narendra Modi Stadium, Ahmedabad",Batting-friendly,Low,Low,High,True bounce
+1426284,2024-04-28,"MA Chidambaram Stadium, Chepauk, Chennai",Spin-friendly,Low,Low,Low,Low
+1426285,2024-04-29,"Eden Gardens, Kolkata",Balanced,Medium,Medium,Moderate,Consistent
+1426286,2024-04-30,"Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",Balanced,Medium,Medium,Moderate,Consistent
+1426287,2024-05-01,"MA Chidambaram Stadium, Chepauk, Chennai",Spin-friendly,Low,Low,Low,Low
+1426288,2024-05-02,"Rajiv Gandhi International Stadium, Uppal, Hyderabad",Balanced,Medium,Medium,Moderate,Consistent
+1426289,2024-05-03,"Wankhede Stadium, Mumbai",Batting-friendly,Low,Low,High,True bounce
+1426290,2024-05-04,"M Chinnaswamy Stadium, Bengaluru",Batting-friendly,Low,Low,High,True bounce
+1426291,2024-05-05,"Himachal Pradesh Cricket Association Stadium, Dharamsala",Balanced,Medium,Medium,Moderate,Consistent
+1426292,2024-05-05,"Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",Balanced,Medium,Medium,Moderate,Consistent
+1426293,2024-05-06,"Wankhede Stadium, Mumbai",Batting-friendly,Low,Low,High,True bounce
+1426294,2024-05-07,"Arun Jaitley Stadium, Delhi",Balanced,Medium,Medium,Moderate,Consistent
+1426295,2024-05-08,"Rajiv Gandhi International Stadium, Uppal, Hyderabad",Balanced,Medium,Medium,Moderate,Consistent
+1426296,2024-05-09,"Himachal Pradesh Cricket Association Stadium, Dharamsala",Balanced,Medium,Medium,Moderate,Consistent
+1426297,2024-05-10,"Narendra Modi Stadium, Ahmedabad",Batting-friendly,Low,Low,High,True bounce
+1426298,2024-05-11,"Eden Gardens, Kolkata",Balanced,Medium,Medium,Moderate,Consistent
+1426299,2024-05-12,"MA Chidambaram Stadium, Chepauk, Chennai",Spin-friendly,Low,Low,Low,Low
+1426300,2024-05-12,"M Chinnaswamy Stadium, Bengaluru",Batting-friendly,Low,Low,High,True bounce
+1426302,2024-05-14,"Arun Jaitley Stadium, Delhi",Balanced,Medium,Medium,Moderate,Consistent
+1426303,2024-05-15,"Barsapara Cricket Stadium, Guwahati",Balanced,Medium,Medium,Moderate,Consistent
+1426305,2024-05-17,"Wankhede Stadium, Mumbai",Batting-friendly,Low,Low,High,True bounce
+1426306,2024-05-18,"M Chinnaswamy Stadium, Bengaluru",Batting-friendly,Low,Low,High,True bounce
+1426307,2024-05-19,"Rajiv Gandhi International Stadium, Uppal, Hyderabad",Balanced,Medium,Medium,Moderate,Consistent
+1426309,2024-05-21,"Narendra Modi Stadium, Ahmedabad",Batting-friendly,Low,Low,High,True bounce
+1426310,2024-05-22,"Narendra Modi Stadium, Ahmedabad",Batting-friendly,Low,Low,High,True bounce
+1426311,2024-05-24,"MA Chidambaram Stadium, Chepauk, Chennai",Spin-friendly,Low,Low,Low,Low
+1426312,2024-05-26,"MA Chidambaram Stadium, Chepauk, Chennai",Spin-friendly,Low,Low,Low,Low
+1473438,2025-03-22,"Eden Gardens, Kolkata",Balanced,Medium,Medium,Moderate,Consistent
+1473439,2025-03-23,"Rajiv Gandhi International Stadium, Uppal, Hyderabad",Balanced,Medium,Medium,Moderate,Consistent
+1473440,2025-03-23,"MA Chidambaram Stadium, Chepauk, Chennai",Spin-friendly,Low,Low,Low,Low
+1473441,2025-03-24,"Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium, Visakhapatnam",Balanced,Medium,Medium,Moderate,Consistent
+1473442,2025-03-25,"Narendra Modi Stadium, Ahmedabad",Batting-friendly,Low,Low,High,True bounce

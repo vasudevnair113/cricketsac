@@ -1,0 +1,7 @@
+__pycache__
+*.pyc
+.venv
+.env*
+test_*.py
+README.md
+deployment-verification.json
